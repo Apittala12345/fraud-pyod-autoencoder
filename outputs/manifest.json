@@ -1,0 +1,20 @@
+{
+  "project": "Fraud Detection with PyOD AutoEncoder",
+  "dataset": "Kaggle Credit Card Fraud Detection (creditcard.csv)",
+  "model": {
+    "algorithm": "PyOD AutoEncoder",
+    "hidden_neurons": [
+      64,
+      32,
+      32,
+      64
+    ],
+    "epochs": 20,
+    "batch_size": 256,
+    "contamination": 0.0017
+  },
+  "metrics": {
+    "roc_auc": 0.960578695462428,
+    "pr_auc": 0.22008473289981031
+  }
+}
